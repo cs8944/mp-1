@@ -1,0 +1,56 @@
+main {
+    height: 110vh;
+}
+
+#prof-h1 {
+    padding-top: 2%;
+    text-align: center;
+    font: bold calc(2px + 5vh) "Lucida Handwriting", sans-serif;
+}
+
+.experiencePara {
+    text-align: left;
+    font-size: calc(2px + 1.3vh);
+    padding: 1vh 1vw 1vh 1vw;
+    margin-bottom: 1vh;
+}
+
+#insideH1-experience {
+    font: calc(2px + 0.7vh) "Lucida Console", Monaco, monospace;
+    border: 1px solid #e5effd;
+    background-color: #e5effd;
+    margin: 2vh 1vw 1vh 1vw;
+    padding: 2vh 1vw 1vh 1vw;
+}
+
+#insideH1-experience ul {
+    margin-bottom: 2vh;
+}
+
+#insideH1-experience ul li {
+    margin-top: 1vh;
+    font-size: calc(2px + 1.2vh);
+    margin-bottom: 1vh;
+}
+
+.pos-title {
+    margin-bottom: 1vh;
+}
+
+@media screen and (max-width: 1250px) {
+    main {
+        height: 130vh;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    main {
+        height: 150vh;
+    }
+}
+
+@media screen and (max-width: 750px) {
+    main {
+        height: 200vh;
+    }
+}

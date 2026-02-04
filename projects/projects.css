@@ -1,0 +1,86 @@
+.projectsPara {
+    font: calc(2px + 1.5vh) "Lucida Console", Monaco, monospace;
+    padding-left: 1.3vw;
+    padding-bottom: 1vw;
+}
+
+a {
+    color: black;
+}
+
+main {
+    height: 180vh;
+}
+
+#calc-title {
+    font: calc(2px + 5vh) "Copperplate Gothic Light";
+    text-align: center;
+}
+
+.calcButton {
+    border-radius: 50%;
+    height: 5vh;
+    width: 5vw;
+    margin: auto;
+    font: bold calc(2px + 1.5vh) "Lucida Console", Monaco, monospace;
+}
+
+#js-calc {
+    border: black solid 5px;
+    margin-top: 10vh;
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    background-image: url("calc-background.webp");
+}
+
+.inputField {
+    margin: auto;
+    width: 5vw;
+    border: 2px solid black;
+    background-color: lightgrey;
+}
+
+img {
+    max-width: 100%;
+}
+
+#output {
+    margin: 0 0 5vh 5vw;
+    font: bold 5vh "Lucida Console", Monaco, monospace;
+}
+
+#plus {
+    margin-right: 20vw;
+}
+
+#minus {
+    margin-left: 20vw;
+}
+
+#divide {
+    margin-right: 20vw;
+}
+
+#power {
+    margin-left: 20vw;
+}
+
+@media screen and (max-width: 1250px) {
+    main {
+        height: 200vh;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    main {
+        height: 225vh;
+    }
+
+    .calcButton {
+        width: 10vw;
+    }
+    .inputField {
+        width: 10vw;
+    }
+}

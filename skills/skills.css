@@ -1,0 +1,26 @@
+#skills-h1 {
+    text-align: center;
+    font: bold calc(2px + 5vh) "Lucida Handwriting", sans-serif;
+    padding-top: 2%;
+}
+
+#insideH1-skills {
+    background-color: #e5effd;
+    margin: 1vh 1vw 1vh;
+    border: 1px solid #e5effd;
+    padding: 3% 3% 3% 3%;
+}
+
+.skills-titles {
+    font: calc(2px + 2vh) "Lucida Console", Monaco, monospace;
+    padding-bottom: 1vh;
+    padding-top: 1vh;
+}
+
+#insideH1-skills ul {
+    font: calc(2px + 1.2vh) "Lucida Console", Monaco, monospace;
+}
+
+#insideH1-skills ul li {
+    padding-bottom: 1vh;
+}
