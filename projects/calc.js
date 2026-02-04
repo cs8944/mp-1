@@ -94,4 +94,3 @@ function isNegative(num) {
         document.getElementById("num2").style.marginLeft = "10vw";
     }
 }
-clear();
